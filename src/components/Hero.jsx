@@ -3,6 +3,7 @@ import { profile } from "../data/content";
 function Hero() {
   return (
     <section id="top" className="hero">
+      <img className="hero__photo" src="/profile.jpg" alt={profile.name} />
       <p className="hero__eyebrow">Hi, I'm</p>
       <h1 className="hero__name">{profile.name}</h1>
       <h2 className="hero__title">{profile.title}</h2>

@@ -96,6 +96,15 @@ h1, h2, h3 {
   text-align: left;
 }
 
+.hero__photo {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+}
+
 .hero__eyebrow {
   color: var(--accent);
   font-weight: 600;
